@@ -1,0 +1,339 @@
+/* CONFIGURACIÓN GENERAL */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Baloo 2', sans-serif;
+    background: #fff5ee;
+    color: #333;
+}
+
+.contenedor {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 14px 14px;
+}
+
+.encabezado {
+    background: linear-gradient(90deg, #ff6a00, #ff3c3c);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+    color: white;
+}
+
+.encabezado h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.encabezado p {
+    margin: 0;
+    opacity: 0.9;
+}
+
+.modoNoche {
+    font-size: 42px;
+    cursor: pointer;
+}
+
+.perfil {
+    margin-top: 8px;
+    padding: 0;
+}
+
+.cabecera {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.foto img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 5px solid #ff8a50;
+}
+
+.info-principal h2 {
+    margin: 4px 0 6px;
+    font-size: 28px;
+}
+
+.menu ul {
+    display: flex;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    text-decoration: none;
+    padding: 8px 16px;
+    background: #ffe0d6;
+    color: #b64120;
+    border-radius: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.menu a:hover {
+    background: #ffb19e;
+}
+
+.btn-contacto {
+    background: #ff8d70;
+    color: #801505;
+}
+
+.btn-contacto:hover {
+    background: #ff6a45;
+    color: white;
+}
+
+.datos {
+    margin-top: 10px;
+    margin-bottom: 6px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 15px;
+    padding: 14px 16px;
+    box-shadow: 0 3px 10px rgba(255, 120, 80, 0.25);
+}
+
+.tarjeta h3 {
+    margin: 0 0 6px;
+    font-size: 14px;
+    color: #ff4500;
+}
+
+.tarjeta p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* CONTACTO */
+
+.contacto {
+    margin-top: 6px;
+    padding-top: 0;
+}
+
+.contacto h2 {
+    margin: 4px 0 8px;
+    font-size: 24px;
+}
+
+.form-contacto {
+    width: 100%;   
+    max-width: 100%;
+    padding: 0;
+    margin-top: 0;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+}
+
+.form-row .form-group {
+    width: 47%;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8px;
+}
+
+.form-group label {
+    font-size: 12px;
+    margin-bottom: 2px;
+    color: #ff6a00;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 5px 8px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    background: #f2f2f2;
+    font-family: inherit;
+    font-size: 10px;
+}
+
+.form-group textarea {
+    height: 60px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #ff6a00;
+    background: #fffaf5;
+}
+
+.btn-enviar {
+    display: block;
+    margin: 8px auto 0;
+    padding: 6px 28px;
+    background: #ff6a00;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-enviar:hover {
+    background: #ff3c3c;
+}
+
+/* FOOTER */
+
+.pie-pagina {
+    margin-top: 24px;
+    padding: 10px 0;
+    color: #444;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.boton-github {
+    text-decoration: none;
+    background: #ff725e;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    transition: 0.2s;
+}
+
+.boton-github:hover {
+    background: #ff3e20;
+}
+
+.icono-github {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    margin-right: 8px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .cabecera {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .foto img {
+        width: 110px;
+        height: 110px;
+    }
+    .menu ul {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .menu a {
+        padding: 6px 12px;
+        font-size: 13px;
+    }
+    .datos {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+    .form-row .form-group {
+        width: 100%;
+    }
+    .pie-pagina {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+    .boton-github {
+        margin-top: 4px;
+        align-self: flex-start;
+    }
+}
+
+/* MODO OSCURO  */
+
+body.modo-oscuro {
+    background: #1c1c1c;
+    color: #eaeaea;
+}
+body.modo-oscuro .encabezado {
+    background: linear-gradient(90deg, #2a2a2a, #1a1a1a);
+    color: #f5f5f5;
+}
+body.modo-oscuro h1,
+body.modo-oscuro h2,
+body.modo-oscuro h3 {
+    color: #ffb08c;
+}
+body.modo-oscuro p {
+    color: #e6e6e6;
+}
+body.modo-oscuro .tarjeta {
+    background: #2e2e2e;
+    border: 1px solid #444;
+    box-shadow: none;
+}
+body.modo-oscuro .tarjeta h3 {
+    color: #ff8d70;
+}
+body.modo-oscuro .menu a {
+    background: #3a3a3a;
+    color: #f7d0c5;
+}
+body.modo-oscuro .menu a:hover {
+    background: #555;
+}
+
+body.modo-oscuro .btn-contacto {
+    background: #7a3c2a;
+    color: #ffd8c7;
+}
+body.modo-oscuro .btn-contacto:hover {
+    background: #a44f39;
+}
+body.modo-oscuro .pie-pagina {
+    color: #e0e0e0;
+}
+body.modo-oscuro .boton-github {
+    background: #444;
+}
+body.modo-oscuro .boton-github:hover {
+    background: #666;
+}
+body.modo-oscuro .icono-github {
+    filter: brightness(0.8);
+}
